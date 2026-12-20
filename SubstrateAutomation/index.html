@@ -1,39 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-124822834-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-124822834-1');
-</script>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/skeleton/2.0.4/skeleton.min.css">
-    <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css?family=Josefin Sans">
-<link rel="stylesheet" type="text/css" media="screen" href="main.css">
-    <title>Substrate Automation</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Substrate Automation | Joey Bullock</title>
+<style>
+:root{--bg:#f7f6f2;--surface:#fff;--text:#1b1f23;--muted:#5b636b;--accent:#0f6b5c;--border:#dcdad2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101413;--surface:#181e1c;--text:#eceeed;--muted:#9aa5a0;--accent:#4cc3a8;--border:#2a3330}}
+:root[data-theme="dark"]{--bg:#101413;--surface:#181e1c;--text:#eceeed;--muted:#9aa5a0;--accent:#4cc3a8;--border:#2a3330}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:600}
+nav span{color:var(--accent)}
+nav a{color:var(--text);text-decoration:none;font-weight:500;font-size:.95rem}
+.hero{padding:56px 0 48px}
+h1{font:700 clamp(2rem,6vw,3.2rem)/1.15 Georgia,"Times New Roman",serif;margin:0 0 16px;letter-spacing:-.01em}
+.lead{font-size:1.15rem;color:var(--muted);max-width:620px;margin:0 0 28px}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600}
+section{padding:40px 0;border-top:1px solid var(--border)}
+h2{font:700 1.6rem/1.2 Georgia,serif;margin:0 0 20px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.tag{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:700}
+.card p,.card li{color:var(--muted);font-size:.97rem}
+ul{padding-left:18px;margin:8px 0 0}
+.steps{counter-reset:s;display:grid;gap:14px;padding:0;list-style:none}
+.steps li{counter-increment:s;padding-left:44px;position:relative;color:var(--muted)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.steps b{color:var(--text)}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.stack span{border:1px solid var(--border);background:var(--surface);padding:4px 12px;border-radius:999px;font-size:.9rem}
+footer{padding:32px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--border)}
+</style>
 </head>
 <body>
-    <h3>Substrate Automation</h3>
-    <div class="container">
-        <div class="eight columns" id="LeftColumn">
-            <p>Substrate Automation delivers top consulting services for your software automation needs.
-            We have expertise in analyzing your business needs, identifying repetetive tasks, and automating
-            those tasks with custom software.
-            </p>
-        </div>
-        <div class="four columns" id="RightColumn">
-            I'm currently working on my site, but if you want to discuss how I can help your business
-            or personal endeavors, contact Joey Bullock <a href="mailto:joey@substrateautomation.com">joey@substrateautomation.com</a>
-        </div>
-    </div>
+<div class="wrap">
+<nav><div>Substrate<span>Automation</span></div><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+<h1>The reliable layer under your workflows.</h1>
+<p class="lead">I build automation, integrations, and reporting that quietly handle the repetitive, error-prone work, so your team can focus on the mission. Custom development for government agencies and non-profit organizations.</p>
+<a class="btn" href="#contact">Start a conversation</a>
+</header>
+
+<section id="services">
+<h2>What I do</h2>
+<div class="grid">
+<div class="card">
+<div class="tag">Public sector</div>
+<h3>Government &amp; public-sector automation</h3>
+<ul>
+<li>Integrations and custom scripting</li>
+<li>Reporting and SQL data solutions</li>
+<li>Data migration and cleanup</li>
+<li>Workflow tooling for government teams</li>
+</ul>
+</div>
+<div class="card">
+<div class="tag">Non-profit</div>
+<h3>Accounting automation</h3>
+<ul>
+<li>Reconciliation and reporting automation</li>
+<li>Fund and grant tracking tools</li>
+<li>Data import, export, and cleanup</li>
+<li>Custom solutions that fit how your team already works</li>
+</ul>
+</div>
+<div class="card">
+<div class="tag">AI-assisted</div>
+<h3>Practical AI in your workflows</h3>
+<ul>
+<li>Using AI tools to build and ship automation faster</li>
+<li>Adding AI to routine work like data review and document handling</li>
+<li>Human review built in where accuracy matters</li>
+<li>Honest guidance on what AI is, and isn’t, good for</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="process">
+<h2>How I work</h2>
+<ol class="steps">
+<li><b>Understand the process.</b> We map what happens today and where time and accuracy are lost.</li>
+<li><b>Build it plainly.</b> Clear, documented code in the tools your team already uses.</li>
+<li><b>Deliver and hand off.</b> Tested, explained, and supported after launch.</li>
+</ol>
+</section>
+
+<section id="about">
+<h2>About</h2>
+<p style="color:var(--muted);max-width:660px">I’m Joey Bullock, a technical delivery consultant with over 12 years of experience working with government organizations, backed by another 8 years of GIS production experience. I also build accounting solutions for non-profits, and I enjoy the work. I also have a firm understanding of working with AI tools, and I use them to build faster while keeping careful human review on the results. Substrate Automation is my independent practice.</p>
+<div class="stack"><span>JavaScript</span><span>SQL</span><span>Python</span><span>GIS</span><span>AI tools</span><span>Integrations</span><span>Reporting</span></div>
+</section>
+
+<section id="contact">
+<h2>Let’s talk</h2>
+<p style="color:var(--muted)">Have a process that eats too much time? Send a short note about it and I’ll reply with ideas and a rough scope.</p>
+<a class="btn" href="mailto:joey@substrateautomation.com?subject=Automation%20project%20inquiry">joey@substrateautomation.com</a>
+</section>
+
+<footer>© 2026 Substrate Automation · Joey Bullock<br>Independent practice. Not affiliated with, sponsored by, or endorsed by any employer or software vendor.</footer>
+</div>
 </body>
 </html>
